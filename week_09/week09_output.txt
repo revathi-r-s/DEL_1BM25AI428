@@ -1,0 +1,5 @@
+Week 9: Attention Pooling & Gated Sequence Models Results
+========================================================================
+BiGRU + Mean Pool                   | Val Accuracy: 100.00% | Params:  55556 | Time: 1.58s
+BiGRU + Learned Attention Pool      | Val Accuracy: 100.00% | Params:  63877 | Time: 1.67s
+Extension: Conv-BiGRU + Gated Attn  | Val Accuracy: 100.00% | Params: 101061 | Time: 2.90s

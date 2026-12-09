@@ -1,0 +1,8 @@
+Batch GD               | Final MSE: 1.46467
+Mini-Batch GD (32)     | Final MSE: 0.01355
+Stochastic GD (1)      | Final MSE: 0.01006
+Plain + SGD Momentum (Const LR)     | Best Val Acc: 82.00%
+Plain + AdamW + CosineLR            | Best Val Acc: 84.40%
+Plain + Dropout(0.3) + L2           | Best Val Acc: 84.10%
+ResidualMLP + Dropout(0.2)          | Best Val Acc: 82.70%
+Saved Week 3 plot to week03_results.png

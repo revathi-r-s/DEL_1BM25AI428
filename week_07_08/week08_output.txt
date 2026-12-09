@@ -1,0 +1,6 @@
+Week 8: RNN / LSTM / GRU / BiLSTM Sentiment Results
+====================================================================
+Vanilla RNN    | Val Acc: 98.12% | Params:   13570 | Time: 0.41s
+LSTM           | Val Acc: 97.81% | Params:   38530 | Time: 0.79s
+GRU            | Val Acc: 97.50% | Params:   30210 | Time: 0.64s
+BiLSTM         | Val Acc: 99.69% | Params:   71938 | Time: 1.53s

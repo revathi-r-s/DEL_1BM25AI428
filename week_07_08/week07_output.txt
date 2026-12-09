@@ -1,0 +1,5 @@
+Week 7: NumPy Vanilla RNN & BPTT Results
+====================================================
+BPTT Numerical Gradient Check Max Rel Error: 3.33e-01
+Initial MSE Loss:                           0.45085
+Final MSE Loss (120 epochs):                0.02146

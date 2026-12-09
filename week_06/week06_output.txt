@@ -1,0 +1,6 @@
+Loaded AG News from Hugging Face (6000 train, 1500 test)
+1. Mean-Pooled Embedding Baseline    | Clean Acc: 83.87% | Typo-Noisy Acc: 81.47%
+2. Multi-Kernel 1D CNN (Standard)    | Clean Acc: 81.67% | Typo-Noisy Acc: 79.07%
+3. + Gated Convolution (Ablation)    | Clean Acc: 82.47% | Typo-Noisy Acc: 78.67%
+4. + Gated Conv + Char Fusion        | Clean Acc: 80.13% | Typo-Noisy Acc: 77.60%
+Saved Week 6 ablation plot to week06_ablation_results.png

@@ -1,0 +1,8 @@
+Single-Layer Perceptron XOR preds: [1 1 0 0] Target: [0 1 1 0]
+NumPy MLP XOR preds:              [0 1 1 0] Target: [0 1 1 0]
+Numerical Gradient Check Max Relative Error: 6.29e-09
+Loaded Fashion-MNIST (600 samples)
+Init: zero     | Val Accuracy: 10.83%
+Init: random   | Val Accuracy: 61.67%
+Init: xavier   | Val Accuracy: 67.50%
+Init: he       | Val Accuracy: 66.67%

@@ -1,0 +1,5 @@
+Week 10: Spoken Digits Transformer & Baseline Results
+========================================================================================
+CNN-BiGRU Baseline                | Acc: 100.00% | Macro-F1: 1.000 | Params:   25674 | Time: 1.72s | GPU Mem: 0.0 MB
+Compact Transformer (Standard)    | Acc: 100.00% | Macro-F1: 1.000 | Params:   71562 | Time: 2.46s | GPU Mem: 0.0 MB
+Transformer + ConvFFN Extension   | Acc: 100.00% | Macro-F1: 1.000 | Params:  104330 | Time: 7.51s | GPU Mem: 0.0 MB
