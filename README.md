@@ -1,7 +1,7 @@
 # DEL_1BM25AI428
 10-week Deep Learning laboratory implementations in Python, NumPy, and PyTorch covering neural networks, backpropagation, optimization, CNNs, RNNs/LSTMs/GRUs, attention pooling, and Transformers, complete with VS Code scripts, terminal output logs (.txt), and visualization plots (.png).
 
-# Deep Learning Laboratory (`DL_Lab_VSCode_Full`)
+# Deep Learning Laboratory (`1BM25AI428_Revathi R S_DEL`)
 
 A structured collection of 10-week Deep Learning laboratory implementations developed and tested in **VS Code**, featuring modular Python scripts, automated visualization plots (`.png`), and saved console output logs (`.txt`).
 
